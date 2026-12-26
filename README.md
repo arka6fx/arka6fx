@@ -7,5 +7,6 @@ Co-founder and CEO of [Yomi](https://getyomi.in), a free personal AI agent that 
 - **[agent-approvals](https://github.com/arka6fx/agent-approvals)**: agents ask before they send, delete or pay.
 - **[d1-memory](https://github.com/arka6fx/d1-memory)**: long-term agent memory on Cloudflare D1 and Vectorize.
 - **[agent-tool-errors](https://github.com/arka6fx/agent-tool-errors)**: tool failures sorted into what an agent should do next.
+- **Fixes merged upstream**: Cloudflare's langchain-cloudflare ([#101](https://github.com/cloudflare/langchain-cloudflare/pull/101), [#102](https://github.com/cloudflare/langchain-cloudflare/pull/102)), Vercel's streamdown ([#761](https://github.com/vercel/streamdown/pull/761)) and Steel's steel-browser ([#440](https://github.com/steel-dev/steel-browser/pull/440)).
 
 [X](https://x.com/arka6ffx) · [LinkedIn](https://www.linkedin.com/in/arka-garai/)
